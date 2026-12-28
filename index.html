@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare simple and flexible pricing plans.">
+  <title>Pricing Plans | Nova</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="pricing-section">
+    <header class="page-header">
+      <span class="eyebrow">SIMPLE, TRANSPARENT PRICING</span>
+      <h1>Choose the plan that fits your goals</h1>
+      <p>Everything you need to do your best work, with a plan that grows with you.</p>
+      <div class="billing-toggle" role="group" aria-label="Billing period">
+        <button id="monthly" class="billing-button active" type="button" aria-pressed="true">Monthly</button>
+        <button id="yearly" class="billing-button" type="button" aria-pressed="false">Yearly <span class="save-label">Save 20%</span></button>
+      </div>
+    </header>
+
+    <section class="pricing-grid" aria-label="Available pricing plans">
+      <article class="card">
+        <div class="plan-icon starter-icon">S</div>
+        <h2>Starter</h2>
+        <p class="plan-description">For individuals getting started.</p>
+        <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="499" data-yearly="4790">499</span></div>
+        <p class="unit">per month</p>
+        <a class="cta secondary-cta" href="mailto:hello@example.com?subject=Starter%20Plan">Get started</a>
+        <div class="feature-heading">What's included</div>
+        <ul class="features">
+          <li>1 project workspace</li>
+          <li>Basic analytics</li>
+          <li>5 GB cloud storage</li>
+          <li>Email support</li>
+          <li>Core integrations</li>
+        </ul>
+      </article>
+
+      <article class="card popular-card">
+        <span class="ribbon">MOST POPULAR</span>
+        <div class="plan-icon pro-icon">P</div>
+        <h2>Pro</h2>
+        <p class="plan-description">For growing teams and creators.</p>
+        <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="999" data-yearly="9590">999</span></div>
+        <p class="unit">per month</p>
+        <a class="cta primary-cta" href="mailto:hello@example.com?subject=Pro%20Plan">Choose Pro</a>
+        <div class="feature-heading">Everything in Starter, plus</div>
+        <ul class="features">
+          <li>Unlimited projects</li>
+          <li>Advanced analytics</li>
+          <li>100 GB cloud storage</li>
+          <li>Priority support</li>
+          <li>Team collaboration</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="plan-icon team-icon">T</div>
+        <h2>Team</h2>
+        <p class="plan-description">For businesses working together.</p>
+        <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="1999" data-yearly="19190">1999</span></div>
+        <p class="unit">per month</p>
+        <a class="cta secondary-cta" href="mailto:hello@example.com?subject=Team%20Plan">Contact sales</a>
+        <div class="feature-heading">Everything in Pro, plus</div>
+        <ul class="features">
+          <li>Unlimited team members</li>
+          <li>Custom reports</li>
+          <li>1 TB cloud storage</li>
+          <li>Dedicated support</li>
+          <li>Advanced security</li>
+        </ul>
+      </article>
+    </section>
+    <footer class="footer-note">All prices are sample prices for this demo. No payment is collected.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
